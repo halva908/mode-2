@@ -1,0 +1,6 @@
+﻿  Mode 2.cpp
+C:\Users\Admin\OneDrive\Рабочий стол\домашние задание\Mode 2\Mode 2.cpp(35,15): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\Admin\OneDrive\Рабочий стол\домашние задание\Mode 2\Mode 2.cpp(36,15): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\Admin\OneDrive\Рабочий стол\домашние задание\Mode 2\Mode 2.cpp(61,20): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\Admin\OneDrive\Рабочий стол\домашние задание\Mode 2\Mode 2.cpp(64,29): warning C4244: =: преобразование "__int64" в "int", возможна потеря данных
+  Mode 2.vcxproj -> C:\Users\Admin\OneDrive\Рабочий стол\домашние задание\Mode 2\x64\Debug\Mode 2.exe
